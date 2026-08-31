@@ -1,0 +1,9 @@
+.adminLayout {
+  min-height: 100vh;
+  background-color: var(--bg-page);
+}
+
+.adminContent {
+  display: flex;
+  flex-direction: column;
+}
